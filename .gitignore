@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# little-saddle runtime state
+.saddle/
+bridge-state.json
+
+# ------------------------------------------------------------------
+# There are no local scanning tools inside this directory.
+#
+# The security scanner, its denylist, the release manifest generator and
+# the generated reports all live OUTSIDE this project (in a sibling
+# folder, `_saddle-tools/`). That is deliberate, not incidental:
+# gitignoring is not enough — `git push` and `git archive` respect it,
+# but zipping the folder or dragging it into a web upload does not.
+#
+# So the published tree contains review *conclusions*, never the review
+# *tooling*. Nothing to ignore here.
+# ------------------------------------------------------------------
+
+# Bellwether: if any of these ever reappear in this tree, something has
+# been copied back by mistake. They are ignored so they cannot be
+# committed while the mistake is being fixed.
+.tools-local/
+_security-review.json
+RELEASE-MANIFEST.json
+RELEASE-STATUS.md
+发布状态*.md
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

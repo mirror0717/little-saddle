@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "little-saddle"
+version = "0.1.0"
+description = "Bridge a tool-capable agent to a web chat assistant that has no API, via the accessibility tree."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "little-saddle contributors" }]
+keywords = [
+    "accessibility",
+    "ui-automation",
+    "chatgpt",
+    "browser-automation",
+    "agent",
+    "automation",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries",
+    "Topic :: Software Development :: Testing",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/mirror0717/little-saddle"
+Repository = "https://github.com/mirror0717/little-saddle"
+Issues = "https://github.com/mirror0717/little-saddle/issues"
+
+[tool.setuptools]
+packages = ["little_saddle"]
+
+[tool.setuptools.package-data]
+little_saddle = ["py.typed"]
